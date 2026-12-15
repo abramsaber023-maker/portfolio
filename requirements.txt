@@ -21,4 +21,8 @@ threadpoolctl==3.5.0
 tzdata==2024.1
 virtualenv==20.26.4
 dj-database-url==2.3.0
+<<<<<<< HEAD
 whitenoise
+=======
+whitenoise
+>>>>>>> 94a436fdd3b200748fc24e959239bcf60cba1e62
